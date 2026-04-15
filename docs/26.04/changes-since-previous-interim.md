@@ -724,6 +724,12 @@ Other breaking changes and new features can be seen in the [full upstream change
 
 ### Cloud deprecations
 
+## Google Cloud
+
+As all `AMD64` images are now built with `AMD64v3` the following CPU platforms (available on `N1` machine types only) are no longer supported:
+* Intel Ivy Bridge
+* Intel Sandy Bridge
+
 ### Security deprecations
 
 ### Hardware support deprecations
